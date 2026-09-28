@@ -15,7 +15,7 @@ Hands-on cybersecurity projects covering network security, defensive monitoring,
 | 07 | [Nmap Vulnerability Assessment](./07-nmap-vulnerability-assessment) | Vulnerability assessment - identifies known weaknesses via Nmap scripts |
 | 08 | [Metasploit Exploitation Lab](./08-metasploit-exploitation-lab) | Offensive security - controlled exploitation lab using Metasploit Framework |
 | 09 | [Phishing Email Analysis & Detection](./09-phishing-analysis) | Email security - analyzes phishing indicators and suspicious email characteristics |
-| 10 | [Azure Windows Security Event Monitoring & Failed Logon Detection](./10-azure-soc-failed-logon-detection) | Cloud security / SOC monitoring - analyzes Windows authentication events using Azure Log Analytics, KQL, and Workbooks |
+| 10 | [Azure Sentinel SOC Lab](./10-Azure-Sentinel-SOC-Lab) | SOC / Cloud Security - Microsoft Sentinel detection engineering, KQL analytics, Windows Security Event monitoring, MITRE ATT&CK mapping, incident investigation, entity mapping, alert grouping, and detection tuning |
 
 ## Tools & Skills
 
