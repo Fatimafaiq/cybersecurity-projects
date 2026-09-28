@@ -1,0 +1,10 @@
+// Privileged Logon Activity
+// Windows Security Event ID: 4672
+// Detects assignment of special privileges to a new logon.
+// Note: Event ID 4672 can represent legitimate SYSTEM or
+// administrative activity and does not by itself prove malicious activity.
+
+Event
+| where EventLog == "Security"
+| where EventID == 4672
+| project TimeGenerated, Computer, EventID, RenderedDescription
