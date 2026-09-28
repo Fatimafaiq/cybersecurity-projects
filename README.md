@@ -20,9 +20,14 @@ Hands-on cybersecurity projects covering network security, defensive monitoring,
 ## Tools & Skills
 
 - **Languages:** Python, KQL
-- **Tools:** Nmap, Metasploit Framework, Wireshark, Microsoft Azure, Azure Log Analytics, Azure Monitor, Azure Workbooks
-- **Concepts:** Network security, vulnerability assessment, defensive monitoring, log analysis, authentication monitoring, security event investigation, threshold-based detection, cryptography, password security
-
+- **SIEM & SOC:** Microsoft Sentinel, Microsoft Defender, Azure Log Analytics, Azure Monitor, Azure Workbooks
+- **Security Tools:** Nmap, Metasploit Framework, Wireshark
+- **Cloud:** Microsoft Azure
+- **Detection Engineering:** KQL analytics rules, threshold-based detections, entity mapping, alert grouping, detection tuning
+- **SOC Operations:** Security event monitoring, incident investigation, alert triage, false-positive analysis
+- **Frameworks:** MITRE ATT&CK
+- **Security Concepts:** Network security, vulnerability assessment, reconnaissance, controlled exploitation, authentication monitoring, log analysis, phishing analysis, defensive monitoring
+  
 ## About
 
 These projects were built as part of hands-on cybersecurity practice, applying both offensive (reconnaissance, exploitation) and defensive (monitoring, log analysis) techniques in isolated lab environments.
