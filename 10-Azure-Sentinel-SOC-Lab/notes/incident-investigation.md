@@ -1,4 +1,4 @@
-# Incident Investigation – Repeated Failed Logon Attempts
+# Incident Investigation - Repeated Failed Logon Attempts
 
 ## Alert
 Repeated Failed Logon Attempts - Windows VM
@@ -11,7 +11,7 @@ Windows Security Event ID 4625
 
 ## MITRE ATT&CK
 - Tactic: Credential Access
-- Technique: T1110 – Brute Force
+- Technique: T1110 - Brute Force
 
 ## Affected Host
 SOC-Windows-VM
