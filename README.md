@@ -1,6 +1,6 @@
 # Cybersecurity Projects
 
-Hands-on cybersecurity projects covering network security, defensive monitoring, web security, and cryptography — built to apply core security concepts through practical implementation rather than theory alone.
+Hands-on cybersecurity projects covering network security, SOC monitoring, vulnerability assessment and phishing analysis, built to apply core security concepts through practical implementation rather than theory alone.
 
 ## Projects
 
